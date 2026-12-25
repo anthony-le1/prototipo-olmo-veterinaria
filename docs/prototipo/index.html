@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Olmo — Clínica veterinaria</title>
+<meta name="claude:search" content="Prototipo web de Olmo, clínica veterinaria ficticia de Quito. Diseño sobrio en crema, verde bosque y dorado, con el retrato de un golden que parpadea. Permite ver servicios y precios, reservar una cita, revisar la ficha de una mascota, seguir la agenda del equipo y conversar con un asistente de WhatsApp de demostración.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap">
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<header class="cb"><div class="w">
+  <button class="mk" type="button" data-v="inicio" aria-label="Olmo, ir al inicio"><svg viewBox="0 0 34 40" aria-hidden="true"><path d="M17 38V14M17 30c-9 0-14-6-14-13C3 9 9 3 17 2c8 1 14 7 14 15 0 7-5 13-14 13M17 23l6-5M17 18l-6-5"/></svg>Olmo</button>
+  <nav class="nv" aria-label="Principal"><button type="button" data-v="inicio">Inicio</button><button type="button" data-v="servicios">Servicios</button><button type="button" data-v="ficha">Mi mascota</button><button type="button" data-v="equipo">Equipo</button></nav>
+  <button class="btn" type="button" data-v="reservar">Reservar cita</button>
+</div></header>
+<main>
+<section class="view" id="inicio" aria-label="Inicio">
+<div class="he">
+  <div class="tx"><h1>Medicina seria, con la calma que ellos necesitan.</h1><p>Clínica para perros y gatos en Quito. Consulta con hora fija, explicación clara y un presupuesto antes de cada tratamiento.</p><div class="ac"><button class="btn" type="button" data-v="reservar">Reservar una cita</button><button class="lk" type="button" data-wa="emer">Tengo una emergencia</button></div></div>
+  <div class="ma"><div class="hi"></div><div class="ar"><div class="pe" id="pe"><img class="b" src="img/golden.webp" alt="Golden retriever sentado, mirando a la cámara"><img class="o" src="img/parpado.webp" alt=""></div></div>
+  <div class="tu" id="tu"></div></div>
+</div>
+<div class="w sv"><div class="t"><h2>Lo que hacemos cada día</h2><p>El precio se conoce antes de empezar.</p><button class="lk" type="button" data-v="servicios">Ver servicios y precios</button></div><div class="gr" id="gr"></div></div>
+<div class="ba"><div class="w"><div class="im"><img src="img/revision.webp" alt="Revisión dental de un perro salchicha con guantes"></div><div class="c"><h2>Así es una visita en Olmo</h2><ol><li><b>Al llegar</b><span>Entras a tu hora. Perros y gatos esperan en salas separadas.</span></li><li><b>En consulta</b><span>El médico revisa, explica lo que encontró y te da el valor de cada opción.</span></li><li><b>En casa</b><span>Recibes la receta y el próximo control en la ficha de tu mascota.</span></li></ol><button class="btn or" type="button" data-v="ficha">Ver una ficha de ejemplo</button></div></div></div>
+</section>
+
+<section class="view pg" id="servicios"><div class="w"><h1>Servicios y precios</h1><div class="sl"><div class="li0" id="li"></div><div class="de" id="de" aria-live="polite"></div></div></div></section>
+
+<section class="view pg" id="ficha"><div class="w fi">
+ <div class="ca id"><div class="f"><img src="img/osito.webp" alt="Bruno, perro de pelo rizado color miel"></div><div class="d"><div><h1>Bruno</h1><p>Ficha de ejemplo</p></div><dl><div><dt>Edad</dt><dd>4 años</dd></div><div><dt>Raza</dt><dd>Labradoodle</dd></div><div><dt>Alergias</dt><dd>Ninguna registrada</dd></div><div><dt>Médico</dt><dd>Dra. Salas</dd></div></dl><button class="btn or" type="button" id="refu">Agendar el refuerzo</button></div></div>
+ <div class="dr"><div class="ca an"><div class="ps"><h2>Peso</h2><p>24,6 kg</p></div><svg id="gp" role="img" aria-label="Peso de Bruno: de 23,1 kilos en julio a 24,6 en diciembre"></svg></div><div class="ca va"><h2>Vacunas</h2><div id="va"></div></div><div class="ca vi"><h2>Últimas visitas</h2><ul id="vs"></ul></div></div>
+</div></section>
+
+<section class="view pg" id="reservar"><div class="w" id="rv"></div></section>
+
+<section class="view pg" id="equipo"><div class="w"><div class="cz"><h1>Agenda de hoy</h1><div class="nu" id="nu"></div></div><div class="ag" id="ag"></div></div></section>
+</main>
+<footer class="pi"><div class="w"><p><b>Horario</b>Lunes a sábado, de 09:00 a 19:00</p><p><b>Emergencias</b>Las 24 horas, todos los días</p><p><b>Dónde</b>Quito, Ecuador</p><p class="no">Prototipo con marca, médicos, mascotas y precios ficticios. Fotos de referencia: Unsplash y scikit-image (gata, CC0).</p></div></footer>
+<div class="vh" id="av" aria-live="polite"></div>
+<script src="js/agente-whatsapp.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
