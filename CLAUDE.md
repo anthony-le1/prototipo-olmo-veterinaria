@@ -30,7 +30,7 @@ Instrucciones para cualquier IA o persona que trabaje en este repositorio. Léel
 10. **El agente nunca da un diagnóstico.** Sus textos de emergencia los aprueba un veterinario.
 11. **No se afirma que el sistema «cumple la ley»** en textos comerciales. Eso lo confirma un abogado.
 
-## Código que viene de Olmo
+## Código que viene de Trufa
 
 [Trufa](https://github.com/anthony-le1/prototipo-trufa-veterinaria) ya tiene construidos acceso, agenda, avisos, carnet y WhatsApp. Antes de escribir una pieza, revisa la tabla «Qué se reutiliza» del README. Si corriges un fallo de seguridad en código compartido, anótalo en `docs/ESTADO.md` para llevarlo también al otro repositorio.
 
