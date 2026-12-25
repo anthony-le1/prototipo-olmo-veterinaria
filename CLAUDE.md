@@ -1,0 +1,43 @@
+# CLAUDE.md — Olmo
+
+Instrucciones para cualquier IA o persona que trabaje en este repositorio. Léelas antes de empezar.
+
+## Estado
+
+**Cimientos escritos; la construcción no ha empezado.** Lee primero `docs/ESTADO.md`: dice qué existe y qué sigue. Cuando Anthony apruebe las decisiones, se arranca por la S0. El prototipo visual está en `docs/prototipo/` y es la referencia de diseño. El alcance comercial no está definido: puede ser solo la web, la web con agente o el sistema con panel (ver `docs/CUMPLIMIENTO.md`). No cargues datos reales de personas en este repositorio.
+
+## Qué leer
+
+| Si la tarea toca… | Lee antes |
+|---|---|
+| Diseño, colores o animaciones | `README.md`, sección Diseño |
+| Base de datos | `docs/BASE-DE-DATOS.md` y `docs/SEGURIDAD.md` |
+| Datos de personas, formularios o avisos | `docs/CUMPLIMIENTO.md` |
+| El agente de WhatsApp o un modelo de IA | `docs/IA.md` |
+| Una decisión ya tomada | `docs/DECISIONES.md` |
+
+## Reglas que no se rompen
+
+1. **Cada negocio ve solo lo suyo.** `negocio_id` y RLS en toda tabla. El valor sale de la sesión con `mi_negocio()`, nunca de un dato enviado por el navegador, el chat o un modelo.
+2. **Secretos fuera del código, del navegador y de las tablas.** Se guardan en los secretos del servidor o en Supabase Vault.
+3. **Nada de datos personales en `console.log`,** errores, analítica ni mensajes de commit. Se registran identificadores.
+4. **La auditoría no se edita ni se borra.**
+5. **No se agrega un dato personal nuevo** sin anotarlo en `docs/CUMPLIMIENTO.md` con su motivo y su plazo.
+6. **No se agrega un proveedor, SDK o modelo** sin anotarlo en la tabla de proveedores.
+7. **La IA está apagada por defecto.** No decide, no escribe SQL y no elige de qué negocio son los datos.
+8. **Ningún tratamiento empieza sin presupuesto aceptado,** salvo una emergencia con motivo escrito. La regla vive en la base, no solo en la pantalla.
+9. **Una consulta firmada no se edita.** Se corrige con una nota aparte.
+10. **El agente nunca da un diagnóstico.** Sus textos de emergencia los aprueba un veterinario.
+11. **No se afirma que el sistema «cumple la ley»** en textos comerciales. Eso lo confirma un abogado.
+
+## Código que viene de Olmo
+
+[Trufa](https://github.com/anthony-le1/prototipo-trufa-veterinaria) ya tiene construidos acceso, agenda, avisos, carnet y WhatsApp. Antes de escribir una pieza, revisa la tabla «Qué se reutiliza» del README. Si corriges un fallo de seguridad en código compartido, anótalo en `docs/ESTADO.md` para llevarlo también al otro repositorio.
+
+## Al terminar
+
+- Actualiza `docs/ESTADO.md`: qué quedó hecho, archivos o tablas nuevas y qué sigue.
+
+- Cambio visual: actualiza la captura y el registro de cambios de diseño del README.
+- Decisión nueva: anótala en `docs/DECISIONES.md`.
+- Tabla nueva: agrega su política RLS y su prueba en el mismo cambio.
