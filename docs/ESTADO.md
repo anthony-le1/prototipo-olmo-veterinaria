@@ -2,12 +2,12 @@
 
 > Léelo al iniciar y actualízalo al terminar cada tarea. Lo marcado como hecho **existe y funciona**.
 
-**Última actualización:** 2026-12-25
+**Última actualización:** 2026-12-30
 **Fase actual:** cimientos escritos. La construcción no ha empezado.
 
 ## Hecho ✅
 
-- Prototipo visual en `docs/prototipo/`: inicio, servicios, ficha, reserva, agenda del equipo y agente de WhatsApp de demostración.
+- Prototipo visual en `docs/prototipo/`: inicio, servicios, ficha, reserva, agenda del equipo y agente de WhatsApp de demostración. Abre con una entrada tipo video.
 - README con diseño, arquitectura, módulos, roles, modelo de datos y plan.
 - Documentos: base de datos, decisiones, seguridad, cumplimiento, IA y borrador de contrato.
 

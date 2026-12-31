@@ -51,7 +51,7 @@ function graf(){var g=$('#gp'),w=g.clientWidth,h=170;if(!w)return;var D=[23.1,23
 var roG=new ResizeObserver(graf);roG.observe($('#gp'));
 function ir(v,q){if(!document.getElementById(v)||!document.getElementById(v).classList.contains('view'))v='inicio';S.v=v;$$('.view').forEach(function(s){s.classList.toggle('on',s.id===v)});$$('.nv button').forEach(function(b){b.dataset.v===v?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current')});
  if(v==='reservar')resv();if(v==='servicios')serv();if(v==='equipo')equipo();if(!q){try{history.replaceState(null,'','#'+v)}catch(e){}scrollTo(0,0)}}
-document.addEventListener('click',function(e){var b=e.target.closest('[data-v],[data-s],[data-l],[data-wa]');if(!b)return;if(b.dataset.v){if(b.dataset.v==='reservar')S.ok=null;ir(b.dataset.v)}else if(b.dataset.s){S.sel=+b.dataset.s;ir('servicios')}else if(b.dataset.l){S.sel=+b.dataset.l;serv();$('[data-l="'+S.sel+'"]').focus({preventScroll:true});if(innerWidth<901)$('#de').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}else WA.abrir(b.dataset.wa,b.textContent)});
+document.addEventListener('click',function(e){var b=e.target.closest('[data-v],[data-s],[data-l],[data-wa]');if(!b)return;if(b.className==='mk'&&S.v==='inicio'&&!inA&&!matchMedia('(prefers-reduced-motion:reduce)').matches){scrollTo(0,0);intro();return}if(b.dataset.v){if(b.dataset.v==='reservar')S.ok=null;ir(b.dataset.v)}else if(b.dataset.s){S.sel=+b.dataset.s;ir('servicios')}else if(b.dataset.l){S.sel=+b.dataset.l;serv();$('[data-l="'+S.sel+'"]').focus({preventScroll:true});if(innerWidth<901)$('#de').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}else WA.abrir(b.dataset.wa,b.textContent)});
 addEventListener('hashchange',function(){ir(location.hash.slice(1),1)});
 /* parpadeo del golden */
 if(!matchMedia('(prefers-reduced-motion:reduce)').matches){var pe=$('#pe');var par=function(){if(S.v==='inicio'){pe.classList.add('ci');setTimeout(function(){pe.classList.remove('ci')},135);if(Math.random()<.25)setTimeout(function(){pe.classList.add('ci');setTimeout(function(){pe.classList.remove('ci')},120)},300)}setTimeout(par,2600+Math.random()*3200)};setTimeout(par,2400)}
@@ -73,5 +73,28 @@ estado:{t:function(){var b=S.A.filter(function(a){return a.n==='Bruno'})[0];retu
 ubica:{t:'Estamos en Quito, de lunes a sábado de 09:00 a 19:00. Emergencias, las 24 horas.',w:'Hola Olmo, ¿me comparten la ubicación?'}},
 kw:[[/emerg|urgen|sangr|convul|respir|veneno|toxic|atrop/,'emer'],[/lista|listo|estado|termin/,'estado'],[/vacun|refuerzo|rabia/,'vacuna'],[/gat|felin/,'felina'],[/corte|pelu|ban|estetic/,'estetica'],[/consult|enferm|vomit|come|doctor/,'consulta'],[/hora|direc|donde|ubica|abren/,'ubica']]});
 function arr(d){d=d||{};if(d.S){S=d.S;OC=d.OC}inicio();serv();equipo();ir(d.S?S.v:(location.hash.slice(1)||'inicio'),1)}
+/* Entrada: penumbra, la luz recorre la cara, abre los ojos y el encuadre baja al arco de la portada */
+var inA=false;
+function intro(){var H=document.documentElement,I=$('#in'),A=$('.ar'),C=$('.in .ic'),P=$('.in .pe'),O=$('.in .o'),Q=$('.in .so'),L=$('.in .lz'),N=$('.in p'),V=$('.in path'),B=$('.in button'),K=$('.in canvas'),x2=K.getContext('2d'),t=0,ant=0,fin=false,W=0,h0=0,m=[];
+ inA=true;H.classList.add('intro');H.classList.add('visto');I.style.clipPath='';for(var i=0;i<34;i++)m.push([Math.random(),Math.random(),.6+Math.random()*1.7,Math.random()*6.28,.3+Math.random()*.7]);
+ function su(x){x=Math.max(0,Math.min(1,x));return x*x*(3-2*x)}
+ function te(e){if(e.key==='Escape')acaba()}addEventListener('keydown',te);I.onclick=acaba;
+ function acaba(){if(fin)return;fin=true;inA=false;H.classList.remove('intro');H.classList.remove('llega');removeEventListener('keydown',te)}
+ var img=$('.in .b');function paso(n){if(fin)return;if(S.v!=='inicio')return acaba();if(!img.complete&&t<.02){if(!ant)ant=n;if(n-ant>2500)return acaba();return requestAnimationFrame(paso)}
+  t+=t?Math.min(.05,(n-ant)/1000):.001;ant=n;if(t>=4.1)return acaba();
+  var vw=I.clientWidth,vh=I.clientHeight,b=A.getBoundingClientRect();if(!b.width)return acaba();if(W!==vw||h0!==vh){W=vw;h0=vh;K.width=vw;K.height=vh}
+  var pw=Math.max(b.width,1.205*b.height),ph=pw*1160/1398,cx=b.width-pw*.345,cy=b.height-ph*.64,e=Math.max(0,Math.min(1,(t-2.35)/1.7));e=e<.5?4*e*e*e:1-Math.pow(-2*e+2,3)/2;
+  var z0=1.03*Math.max(.44*vw/(pw*.345),.56*vw/cx,.44*vh/cy,.56*vh/(ph*.64))*(1.07-.07*su(t/2.5)),q=z0*Math.pow(1/z0,e),g=Math.abs(z0-1)<.01?e:(z0-q)/(z0-1),X=(vw*.56-cx*z0),Y=(vh*.44-cy*z0),x=X+(b.left-X)*g,y=Y+(b.top-Y)*g;
+  C.style.width=b.width+'px';C.style.height=b.height+'px';C.style.transform='translate('+x+'px,'+y+'px) scale('+q+')';
+  if(e>0){var rd=(parseFloat(getComputedStyle(A).borderTopLeftRadius)||0)*su(e*1.3);I.style.clipPath='inset('+Math.max(0,y)+'px '+Math.max(0,vw-x-b.width*q)+'px '+Math.max(0,vh-y-b.height*q)+'px '+Math.max(0,x)+'px round '+rd+'px 0 0 0)';if(e>.45)H.classList.add('llega')}
+  O.style.opacity=1-su((t-1.62)/.2);
+  /* la luz entra por la izquierda y se abre */
+  var l=su((t-.15)/1.75),ab=su((t-1.45)/1.1),lx=26+l*34,rr=17+l*23+ab*120;Q.style.background='radial-gradient(ellipse '+rr*1.05+'vmax '+rr+'vmax at '+lx+'% '+(30+l*12)+'%,rgba(5,15,11,'+(.96*(1-su((t-.1)/1.3)))+'),rgba(5,15,11,.93) 72%,#050F0B)';Q.style.opacity=1-su((t-1.7)/.95);
+  L.style.transform='translateX('+(-55+l*62)+'%)';L.style.opacity=(1-su((t-2.3)/1.1))*su(t/.5);
+  x2.clearRect(0,0,vw,vh);var mo=su((t-.3)/.8)*(1-su((t-2.3)/.9));if(mo>.01)m.forEach(function(p){var px=(p[0]+t*.018*p[4])%1*vw,py=((p[1]-t*.03*p[4]+1)%1)*vh,d=Math.exp(-Math.pow((px/vw*100-lx)/26,2));x2.globalAlpha=mo*d*(.35+.45*Math.sin(p[3]+t*3)*Math.sin(p[3]+t*3));x2.fillStyle='#FFE2A8';x2.beginPath();x2.arc(px,py,p[2],0,6.3);x2.fill()});
+  N.style.opacity=su((t-.65)/.6)*(1-su((t-2.15)/.45));V.parentNode.style.strokeDashoffset=140*(1-su((t-.65)/1.1));B.style.opacity=1-su(e*4);B.style.visibility=e>.3?'hidden':'';
+  requestAnimationFrame(paso)}
+ requestAnimationFrame(paso)}
 var hot=window.claude&&window.claude.hot;if(hot&&hot.snapshot)hot.snapshot(function(){var c=JSON.parse(JSON.stringify(S));c.t='';return {S:c,OC:OC}});
 if(hot&&hot.ready)hot.ready(arr);else arr(hot&&hot.data);
+if(document.documentElement.classList.contains('intro')){if(S.v==='inicio')intro();else document.documentElement.classList.remove('intro')}

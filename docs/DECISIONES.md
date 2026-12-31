@@ -20,6 +20,7 @@ Son **propuestas** hasta que Anthony las confirme. Al aprobar una, cambia su est
 | D-14 | La gran escala se calcula antes de aceptar datos reales | Puede obligar a tener delegado y auditoría | Propuesta |
 | D-15 | Si hay panel, el negocio es responsable y la empresa de Anthony, encargada | Cada parte sabe qué debe cumplir | Propuesta |
 | D-16 | Vender por niveles: web, web con agente o sistema con panel | No todos los clientes necesitan el panel | Propuesta |
+| D-17 | Entrada tipo video de unos 4 s, que se puede saltar | Es lo que distingue a las versiones premium | Aprobada 2026-12-30 |
 
 ### La D-07 con más detalle
 

@@ -2,7 +2,9 @@
 
 Sistema web para clínicas veterinarias: **sitio público con reservas**, **agenda del equipo**, **historia clínica con presupuesto aceptado antes de tratar**, **ficha digital de la mascota** y **agente de WhatsApp**.
 
-**Estado:** prototipo visual terminado y cimientos escritos · la construcción todavía no empieza · **Actualizado:** 2026-12-25
+**Versión:** premium del rubro veterinario · la sencilla es [Trufa](https://github.com/anthony-le1/prototipo-trufa-veterinaria)
+
+**Estado:** prototipo visual terminado y cimientos escritos · la construcción todavía no empieza · **Actualizado:** 2026-12-30
 
 ![Portada de Olmo](docs/portada.jpg)
 
@@ -61,6 +63,25 @@ El GIF va a 5 cuadros por segundo para que pese poco; en el prototipo el movimie
 **Estilo:** lujo minimalista y serio. Fondo crema, mucho espacio, letra clásica, una sola foto protagonista y arcos como forma de la marca.
 
 **Frase de portada:** Medicina seria, con la calma que ellos necesitan.
+
+### Entrada tipo video
+
+![Entrada de Olmo](docs/pantallas/entrada.gif)
+
+Es la firma de las versiones premium. Dura unos 4 segundos y se arma con la misma foto; no es un archivo de video. El GIF va a pocos cuadros.
+
+| Segundo | Qué se ve |
+|---|---|
+| 0 a 1,5 | Penumbra verde; una luz cálida recorre la cara del golden, que tiene los ojos cerrados. Se dibuja el logotipo |
+| 1,6 a 1,8 | Abre los ojos |
+| 1,7 a 2,6 | Se aclara toda la escena |
+| 2,3 a 4 | El encuadre se aleja hasta quedar en el arco de la portada |
+
+**Reglas de la entrada**
+- Se puede saltar con el botón, con un clic o con Esc.
+- Solo aparece al llegar al inicio, no al abrir otra sección.
+- Con movimiento reducido no aparece.
+- Termina en el lugar exacto de la portada, sin corte.
 
 ### Color
 
@@ -138,7 +159,7 @@ La consulta, el presupuesto y la receta **todavía no tienen pantalla en el prot
 
 | Qué se mueve | Cuándo | Cómo |
 |---|---|---|
-| **Entrada** | Al abrir | El arco se descubre de abajo hacia arriba en 1,5 s; luego aparece su línea dorada |
+| **Entrada** | Al abrir el inicio | Descrita arriba; luego aparece la línea dorada del arco |
 | **Golden** | Siempre | Respira en ciclos de 5,5 s y parpadea cada 2,6 a 5,8 s |
 | **Trazos** | Al abrir la ficha o confirmar | El peso y el latido se dibujan en menos de 2 s |
 | **Cambio de sección** | Al navegar | Sube 12 px y aparece en 0,6 s |
@@ -213,6 +234,8 @@ Cada cambio se anota aquí, con su captura actualizada en `docs/pantallas/`.
 |---|---|---|
 | 2026-12-25 | Se documenta el diseño del prototipo | Punto de partida |
 | 2026-12-25 | Bordes de campos y fichas más oscuros | Tenían 2,1:1 de contraste y se necesitan 3:1 |
+| 2026-12-30 | Entrada tipo video | Distingue a las versiones premium |
+| 2026-12-30 | En celular, la foto va justo después del título | Debe verse desde el primer momento |
 
 ## Arquitectura
 

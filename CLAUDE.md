@@ -28,7 +28,8 @@ Instrucciones para cualquier IA o persona que trabaje en este repositorio. Léel
 8. **Ningún tratamiento empieza sin presupuesto aceptado,** salvo una emergencia con motivo escrito. La regla vive en la base, no solo en la pantalla.
 9. **Una consulta firmada no se edita.** Se corrige con una nota aparte.
 10. **El agente nunca da un diagnóstico.** Sus textos de emergencia los aprueba un veterinario.
-11. **No se afirma que el sistema «cumple la ley»** en textos comerciales. Eso lo confirma un abogado.
+11. **La entrada siempre se puede saltar** y no aparece con movimiento reducido.
+12. **No se afirma que el sistema «cumple la ley»** en textos comerciales. Eso lo confirma un abogado.
 
 ## Código que viene de Trufa
 
@@ -37,7 +38,6 @@ Instrucciones para cualquier IA o persona que trabaje en este repositorio. Léel
 ## Al terminar
 
 - Actualiza `docs/ESTADO.md`: qué quedó hecho, archivos o tablas nuevas y qué sigue.
-
 - Cambio visual: actualiza la captura y el registro de cambios de diseño del README.
 - Decisión nueva: anótala en `docs/DECISIONES.md`.
 - Tabla nueva: agrega su política RLS y su prueba en el mismo cambio.
