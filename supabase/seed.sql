@@ -44,3 +44,45 @@ begin
     values (u.id, '11111111-1111-1111-1111-111111111111', u.nombre, u.rol || '@olmo-demo.test', u.rol);
   end loop;
 end $$;
+
+-- S2: servicios, precios y horario de EJEMPLO (sacados del prototipo; se confirman con el cliente).
+do $$
+declare
+  v_neg uuid := '11111111-1111-1111-1111-111111111111';
+  s record;
+  v_id uuid;
+begin
+  for s in
+    select * from (values
+      ('Consulta general', 'consulta', 'Revisión completa y diagnóstico', 25, 30, 'consulta', 1,
+        array['Examen físico de cabeza a cola', 'Explicación y opciones con su precio', 'Control sin costo dentro de los 7 días']),
+      ('Vacunas y prevención', 'vacunacion', 'Refuerzos y desparasitación', 20, 15, 'revision', 2,
+        array['Revisión previa a la vacuna', 'Registro en la ficha', 'Aviso del siguiente refuerzo']),
+      ('Medicina felina', 'consulta', 'Consulta en sala solo para gatos', 28, 40, 'gata', 3,
+        array['Sala sin perros', 'Tiempo extra para que se adapte', 'Consejos para el transporte']),
+      ('Baño y estética', 'estetica', 'Corte, uñas y cuidado de la piel', 28, 90, 'caniche', 4,
+        array['Baño, secado y cepillado', 'Corte según la raza', 'Revisión de piel y oídos'])
+    ) as t (nombre, tipo, descripcion, precio, minutos, imagen, orden, incluye)
+  loop
+    insert into servicios (negocio_id, nombre, tipo, descripcion, incluye, precio_base,
+      duracion_min, imagen, en_portada, orden)
+    values (v_neg, s.nombre, s.tipo, s.descripcion, s.incluye, s.precio, s.minutos, s.imagen, true, s.orden)
+    returning id into v_id;
+
+    insert into servicio_tamanos (negocio_id, servicio_id, tamano, recargo, minutos_extra)
+    select v_neg, v_id, t.tamano,
+      case when s.tipo = 'estetica' then t.recargo else 0 end,
+      case when s.tipo = 'estetica' then t.minutos else 0 end
+    from (values ('pequeno', 0, 0), ('mediano', 6, 15), ('grande', 12, 30)) as t (tamano, recargo, minutos);
+  end loop;
+
+  -- Lunes a sábado de 09:00 a 19:00, domingo cerrado
+  insert into horario_atencion (negocio_id, dia_semana, cerrado, abre, cierra)
+  select v_neg, d, d = 7,
+    case when d < 7 then time '09:00' end,
+    case when d < 7 then time '19:00' end
+  from generate_series(1, 7) d;
+
+  insert into excepciones_horario (negocio_id, fecha, motivo) values
+    (v_neg, '2027-01-01', 'Año Nuevo');
+end $$;

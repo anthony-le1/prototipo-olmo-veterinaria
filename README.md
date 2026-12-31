@@ -4,7 +4,7 @@ Sistema web para clínicas veterinarias: **sitio público con reservas**, **agen
 
 **Versión:** premium del rubro veterinario · la sencilla es [Trufa](https://github.com/anthony-le1/prototipo-trufa-veterinaria)
 
-**Estado:** en construcción · S0 y S1 (cimientos y acceso) funcionan en local y la integración continua pasa · **Actualizado:** 2026-12-31
+**Estado:** en construcción · S0 a S2 (cimientos, acceso, sitio y servicios) funcionan en local · **Actualizado:** 2026-12-31
 
 ![Portada de Olmo](docs/portada.jpg)
 
@@ -236,6 +236,7 @@ Cada cambio se anota aquí, con su captura actualizada en `docs/pantallas/`.
 | 2026-12-25 | Bordes de campos y fichas más oscuros | Tenían 2,1:1 de contraste y se necesitan 3:1 |
 | 2026-12-30 | Entrada tipo video | Distingue a las versiones premium |
 | 2026-12-30 | En celular, la foto va justo después del título | Debe verse desde el primer momento |
+| 2026-12-31 | Sitio construido (S2): sin «Próxima hora libre», «Mi mascota», «Equipo» ni agente; «Reservar» abre WhatsApp. Capturas: [portada](docs/pantallas/s2-portada.jpg) y [servicios](docs/pantallas/s2-servicios.jpg) | Esas piezas llegan con la S3, S5 y S7 |
 
 ## Arquitectura
 

@@ -4,7 +4,7 @@ Instrucciones para cualquier IA o persona que trabaje en este repositorio. Léel
 
 ## Estado
 
-**S0 y S1 construidas en local** (2026-12-31); sigue la S2. Lee primero `docs/ESTADO.md`: dice qué existe y qué sigue. El prototipo visual está en `docs/prototipo/` y es la referencia de diseño. El alcance comercial no está definido: puede ser solo la web, la web con agente o el sistema con panel (ver `docs/CUMPLIMIENTO.md`). No cargues datos reales de personas en este repositorio.
+**S0, S1 y S2 construidas** (2026-12-31); sigue la S3. Lee primero `docs/ESTADO.md`: dice qué existe y qué sigue. El prototipo visual está en `docs/prototipo/` y es la referencia de diseño. El alcance comercial no está definido: puede ser solo la web, la web con agente o el sistema con panel (ver `docs/CUMPLIMIENTO.md`). No cargues datos reales de personas en este repositorio.
 
 ## Qué leer
 
