@@ -3,7 +3,7 @@
 > Léelo al iniciar y actualízalo al terminar cada tarea. Lo marcado como hecho **existe y funciona**.
 
 **Última actualización:** 2026-12-31
-**Fase actual:** S0 terminada en local. S1 funciona, con un criterio pendiente.
+**Fase actual:** S0 terminada, con la integración continua en verde. S1 funciona, con un criterio pendiente.
 
 ## Hecho ✅
 
@@ -23,8 +23,7 @@
 
 ## Siguiente ⏭️
 
-1. Subir los cambios y confirmar la integración continua en verde en GitHub: todavía no ha corrido.
-2. S2 · Sitio y servicios: portada con la entrada, servicios, precios y horario editables. La portada actual es provisional.
+1. S2 · Sitio y servicios: portada con la entrada, servicios, precios y horario editables. La portada actual es provisional.
 
 ## Pendiente de fases anteriores
 

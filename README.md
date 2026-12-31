@@ -4,7 +4,7 @@ Sistema web para clínicas veterinarias: **sitio público con reservas**, **agen
 
 **Versión:** premium del rubro veterinario · la sencilla es [Trufa](https://github.com/anthony-le1/prototipo-trufa-veterinaria)
 
-**Estado:** en construcción · S0 y S1 (cimientos y acceso) funcionan en local · **Actualizado:** 2026-12-31
+**Estado:** en construcción · S0 y S1 (cimientos y acceso) funcionan en local y la integración continua pasa · **Actualizado:** 2026-12-31
 
 ![Portada de Olmo](docs/portada.jpg)
 
