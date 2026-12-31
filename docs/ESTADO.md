@@ -26,6 +26,10 @@
 
 - Nada.
 
+## Antes de producción 🔒
+
+- [ ] Completar la [lista obligatoria de seguridad](ANTES-DE-PRODUCCION.md), incluido activar Dependabot. Sin ella no se cargan datos reales.
+
 ## Siguiente ⏭️
 
 1. S3 · Agenda y salas: salas, profesionales, mascotas y reserva en línea sin cruces.

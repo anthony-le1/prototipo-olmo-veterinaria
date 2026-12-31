@@ -492,6 +492,7 @@ docs/                     Esta documentación
 | S6 · Consulta y presupuesto | Historia, presupuesto, tratamiento y firma | Sin presupuesto aceptado, la base rechaza el tratamiento |
 | S7 · Receta y WhatsApp | Receta, agente y recordatorios | Una emergencia llega a una persona |
 | S8 · Cierre | OWASP ZAP, accesibilidad, respaldo y manuales | Restaurar un respaldo funciona |
+| **Antes de producción** 🔒 | [Lista obligatoria de seguridad](docs/ANTES-DE-PRODUCCION.md) | Todas las casillas están marcadas, con fecha |
 
 De la S0 a la S5 casi todo es adaptar lo que ya funciona en Trufa. **El trabajo nuevo está en la S6.**
 
