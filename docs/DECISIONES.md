@@ -4,13 +4,13 @@ Son **propuestas** hasta que Anthony las confirme. Al aprobar una, cambia su est
 
 | # | Decisión | Motivo | Estado |
 |---|---|---|---|
-| D-01 | Next.js + TypeScript para el sitio y el panel | Es el stack de Trufa y GymOS: un solo lenguaje y buen SEO | Propuesta |
-| D-02 | Supabase sin backend propio | Autenticación, permisos, archivos y funciones en un mismo servicio | Propuesta |
-| D-03 | `negocio_id` en todas las tablas desde el inicio | Añadirlo después obliga a migrar todo | Propuesta |
-| D-04 | Las reglas críticas viven en PostgreSQL | Una validación solo en pantalla se puede saltar | Propuesta |
+| D-01 | Next.js + TypeScript para el sitio y el panel | Es el stack de Trufa y GymOS: un solo lenguaje y buen SEO | Aprobada 2026-12-30 |
+| D-02 | Supabase sin backend propio | Autenticación, permisos, archivos y funciones en un mismo servicio | Aprobada 2026-12-30 |
+| D-03 | `negocio_id` en todas las tablas desde el inicio | Añadirlo después obliga a migrar todo | Aprobada 2026-12-30 |
+| D-04 | Las reglas críticas viven en PostgreSQL | Una validación solo en pantalla se puede saltar | Aprobada 2026-12-30 |
 | D-05 | Agente de WhatsApp con menú y palabras clave | Predecible y de bajo costo; la IA se evalúa después | Propuesta |
-| D-06 | Desarrollo en local; nube solo al mostrar o vender | El plan gratuito de Supabase permite 2 proyectos activos | Propuesta |
-| D-07 | Olmo parte de una copia del código de Trufa y luego sigue su camino | Acceso, agenda, avisos, carnet y WhatsApp ya están hechos y probados. Olmo cambia el centro del sistema: consulta, presupuesto y receta | Propuesta |
+| D-06 | Desarrollo en local; nube solo al mostrar o vender | El plan gratuito de Supabase permite 2 proyectos activos | Aprobada 2026-12-30 |
+| D-07 | Olmo parte de una copia del código de Trufa y luego sigue su camino | Acceso, agenda, avisos, carnet y WhatsApp ya están hechos y probados. Olmo cambia el centro del sistema: consulta, presupuesto y receta | Aprobada 2026-12-30 |
 | D-08 | Ningún tratamiento empieza sin presupuesto aceptado, salvo emergencia con motivo | Es lo que promete el sitio; la base lo impide aunque la pantalla falle | Propuesta |
 | D-09 | Una consulta firmada no se edita; se agrega una nota de corrección | La historia debe mostrar qué se supo y cuándo | Propuesta |
 | D-10 | Las citas reservan médico **y** sala | Dos médicos libres con una sola sala siguen siendo un solo turno | Propuesta |

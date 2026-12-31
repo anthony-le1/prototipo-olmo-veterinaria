@@ -4,7 +4,7 @@ Sistema web para clínicas veterinarias: **sitio público con reservas**, **agen
 
 **Versión:** premium del rubro veterinario · la sencilla es [Trufa](https://github.com/anthony-le1/prototipo-trufa-veterinaria)
 
-**Estado:** prototipo visual terminado y cimientos escritos · la construcción todavía no empieza · **Actualizado:** 2026-12-30
+**Estado:** en construcción · S0 y S1 (cimientos y acceso) funcionan en local · **Actualizado:** 2026-12-31
 
 ![Portada de Olmo](docs/portada.jpg)
 
@@ -494,7 +494,7 @@ docs/                     Esta documentación
 
 De la S0 a la S5 casi todo es adaptar lo que ya funciona en Trufa. **El trabajo nuevo está en la S6.**
 
-**Este plan no ha empezado.** Se activa cuando Anthony apruebe las [decisiones](docs/DECISIONES.md). Hasta entonces solo se usan datos ficticios.
+**El plan empezó el 2026-12-30.** El avance está en [Estado](docs/ESTADO.md). Hasta tener un cliente con contrato solo se usan datos ficticios.
 
 **Fuera de la versión 1:** facturación electrónica, pagos en línea, hospitalización y aplicación móvil nativa.
 

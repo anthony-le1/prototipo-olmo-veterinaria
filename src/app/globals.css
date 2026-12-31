@@ -1,0 +1,85 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@theme inline {
+  --font-sans: var(--fuente-texto), system-ui, "Segoe UI", sans-serif;
+  --font-titulos: var(--fuente-titulos), Georgia, serif;
+  --font-mono: ui-monospace, monospace;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-destructive: var(--destructive);
+  --color-marca-bosque-2: var(--marca-bosque-2);
+  --color-marca-oro: var(--marca-oro);
+  --color-marca-oro-claro: var(--marca-oro-claro);
+  --radius-sm: var(--radius);
+  --radius-md: var(--radius);
+  --radius-lg: var(--radius);
+}
+
+/* Valores del prototipo (README, «Cómo pasa el diseño al sistema»). Ningún color se escribe suelto. */
+:root {
+  --background: #f7f2e9;
+  --foreground: #1b2a24;
+  --card: #fffcf6;
+  --card-foreground: #1b2a24;
+  --popover: #fffcf6;
+  --popover-foreground: #1b2a24;
+  --primary: #14342a;
+  --primary-foreground: #ffffff;
+  --secondary: #dde3d2;
+  --secondary-foreground: #14342a;
+  --muted: #eee8db;
+  --muted-foreground: #55615a;
+  --accent: #dde3d2;
+  --accent-foreground: #14342a;
+  --destructive: #9a2f22;
+  --border: #e0d6c4;
+  --input: #8f8570;
+  --ring: #8a6420;
+  --radius: 22px;
+  --marca-bosque-2: #1f4a3c;
+  --marca-oro: #8a6420;
+  --marca-oro-claro: #d6b36c;
+}
+
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+  body {
+    background: var(--background);
+    color: var(--foreground);
+  }
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+  }
+  .bg-primary :focus-visible {
+    outline-color: var(--marca-oro-claro);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

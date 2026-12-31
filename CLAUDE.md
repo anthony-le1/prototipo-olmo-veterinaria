@@ -4,7 +4,7 @@ Instrucciones para cualquier IA o persona que trabaje en este repositorio. Léel
 
 ## Estado
 
-**Cimientos escritos; la construcción no ha empezado.** Lee primero `docs/ESTADO.md`: dice qué existe y qué sigue. Cuando Anthony apruebe las decisiones, se arranca por la S0. El prototipo visual está en `docs/prototipo/` y es la referencia de diseño. El alcance comercial no está definido: puede ser solo la web, la web con agente o el sistema con panel (ver `docs/CUMPLIMIENTO.md`). No cargues datos reales de personas en este repositorio.
+**S0 y S1 construidas en local** (2026-12-31); sigue la S2. Lee primero `docs/ESTADO.md`: dice qué existe y qué sigue. El prototipo visual está en `docs/prototipo/` y es la referencia de diseño. El alcance comercial no está definido: puede ser solo la web, la web con agente o el sistema con panel (ver `docs/CUMPLIMIENTO.md`). No cargues datos reales de personas en este repositorio.
 
 ## Qué leer
 
@@ -34,6 +34,19 @@ Instrucciones para cualquier IA o persona que trabaje en este repositorio. Léel
 ## Código que viene de Trufa
 
 [Trufa](https://github.com/anthony-le1/prototipo-trufa-veterinaria) ya tiene construidos acceso, agenda, avisos, carnet y WhatsApp. Antes de escribir una pieza, revisa la tabla «Qué se reutiliza» del README. Si corriges un fallo de seguridad en código compartido, anótalo en `docs/ESTADO.md` para llevarlo también al otro repositorio.
+
+## Comandos
+
+```bash
+npx supabase start          # Supabase local (Docker); API en :55721, correos en :55724
+npx supabase db reset       # recrea la base con migraciones y datos de ejemplo
+npm run configurar:local    # después de cada reset: secreto del servidor en Vault
+npm run dev                 # http://localhost:3008
+npm run test:bd             # pruebas de permisos y RLS
+npm run lint && npm run format:check && npm run build
+```
+
+La primera vez, copia `.env.example` a `.env.local` y pon las claves que muestra `npx supabase status`. Usuarios de ejemplo: `<rol>@olmo-demo.test`, con la contraseña escrita en `supabase/seed.sql`.
 
 ## Al terminar
 

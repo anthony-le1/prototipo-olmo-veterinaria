@@ -47,6 +47,7 @@ Base: artículos 34 y 47 de la [LOPDP](https://procuraduria.utpl.edu.ec/sitios/d
 | Dato | ¿Se guarda? | Motivo |
 |---|---|---|
 | Nombre, celular, correo opcional del dueño | Sí | Turnos y avisos |
+| Nombre, correo y rol del personal; intentos de ingreso | Sí | Acceso al panel, bloqueo y auditoría. El plazo se fija en el contrato |
 | Mascota: raza, peso, vacunas, notas de manejo | Sí | Atención. No es dato personal por sí solo, pero se protege igual porque está ligado al dueño |
 | Consulta: motivo, hallazgos, diagnóstico y receta | Sí | Historia de la mascota. Lleva el nombre del médico, que es dato personal del equipo |
 | Presupuesto: valores, respuesta y medio | Sí | Probar qué aceptó el dueño y cuándo |
